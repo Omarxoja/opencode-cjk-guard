@@ -20,6 +20,7 @@
   "files": [
     "index.ts",
     "README.md",
+    "README.en.md",
     "LICENSE"
   ],
   "dependencies": {
