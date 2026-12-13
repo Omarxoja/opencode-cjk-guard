@@ -162,6 +162,7 @@ opencode-cjk-guard/
 │   └── opencode.jsonc     # пример конфигурации
 ├── package.json
 ├── tsconfig.json
+├── CHANGELOG.md
 ├── LICENSE
 ├── README.md              # русский
 └── README.en.md           # английский
