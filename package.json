@@ -1,0 +1,28 @@
+{
+  "name": "opencode-cjk-guard",
+  "version": "0.1.0",
+  "description": "OpenCode V2 plugin that keeps Chinese (Han) characters out of model answers: injects a language rule and rewrites streamed provider text.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "cjk",
+    "chinese",
+    "han",
+    "sanitizer",
+    "language",
+    "qwen"
+  ],
+  "exports": {
+    ".": "./index.ts"
+  },
+  "files": [
+    "index.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "@opencode/plugin": "latest"
+  }
+}

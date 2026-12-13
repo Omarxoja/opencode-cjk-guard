@@ -1,0 +1,12 @@
+// Пример: плагин лежит в <проект>/plugins/opencode-cjk-guard
+{
+  "$schema": "https://opencode.ai/config.json",
+  "plugins": [
+    {
+      "package": "./plugins/opencode-cjk-guard",
+      "options": {
+        "temperature": 0.6
+      }
+    }
+  ]
+}
